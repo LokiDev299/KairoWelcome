@@ -1,0 +1,6 @@
+name: KairoWelcome
+version: 1.0.0
+main: com.kairo.welcome.KairoWelcome
+api-version: '1.21'
+author: Kairo7SMP
+description: Bienvenidas personalizadas para Kairo7SMP

@@ -1,0 +1,14 @@
+welcome:
+  chat:
+    - "&5&m--------------------------------"
+    - "&d&l          KAIRO7SMP"
+    - ""
+    - "&5✦ &f¡Bienvenido, &d%player%&f!"
+    - "&5➜ &fJugadores: &d%online%/%max%"
+    - "&5➜ &f¡Disfruta de tu aventura!"
+    - "&5&m--------------------------------"
+  title: "&d&l¡BIENVENIDO!"
+  subtitle: "&fKairo7SMP"
+  sound: "minecraft:entity.player.levelup"
+first-join:
+  message: "&d✦ &f¡%player% se ha unido por primera vez!"
